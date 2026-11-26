@@ -1,6 +1,6 @@
 {
   "_help": "Fill the {{PLACEHOLDER}} values below. A value left as {{...}} or empty is treated as 'not provided': measured values show 'being measured', and the video and download blocks are hidden.",
-  "siteUrl": "https://oshadha345.github.io/optilink/",
+  "siteUrl": "https://thaariq19.github.io/optilink/",
   "basePath": "/optilink/",
   "repoUrl": "https://github.com/Oshadha345/optilink",
   "contactEmail": "{{CONTACT_EMAIL}}",
